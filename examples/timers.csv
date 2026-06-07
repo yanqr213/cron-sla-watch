@@ -1,0 +1,3 @@
+unit,schedule,next,last,activates
+cache-warm.timer,0 */6 * * *,2026-06-07T18:00:00,2026-06-07T12:00:03,cache-warm.service
+cert-renew.timer,0 3 * * 0,2026-06-14T03:00:00,2026-06-07T03:01:12,cert-renew.service

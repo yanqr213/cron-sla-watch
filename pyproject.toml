@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cron-sla-watch"
+version = "0.1.0"
+description = "Offline SLA health auditor for cron jobs, systemd timers, and scheduled task run logs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "cron-sla-watch contributors"}
+]
+keywords = ["cron", "sla", "observability", "devops", "systemd", "ci"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Monitoring",
+  "Topic :: Utilities"
+]
+
+[project.scripts]
+cron-sla-watch = "cron_sla_watch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,4 @@
+# Example production crontab.
+*/15 * * * * /usr/local/bin/backup-db # name:backup-db
+0 2 * * * /usr/local/bin/rotate-logs # name:rotate-logs
+30 6 * * 1-5 /usr/local/bin/send-digest # name:weekday-digest
